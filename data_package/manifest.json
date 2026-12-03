@@ -1,10 +1,10 @@
 {
   "dataset_name": "Russian Infrastructure Explorer Dataset",
-  "build_id": "2026-12-01T23:12:28Z",
+  "build_id": "2026-12-03T04:08:15Z",
   "pipeline_version": "0.8.0",
-  "record_count": 415014,
+  "record_count": 415036,
   "source_count": 7553,
-  "generated_at": "2026-12-01T23:12:28Z",
+  "generated_at": "2026-12-03T04:08:15Z",
   "files": {
     "objects_csv": "data/normalized_infrastructure.csv",
     "objects_geojson": "data/normalized_infrastructure.geojson",
