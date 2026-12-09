@@ -1,10 +1,10 @@
 {
   "generated_from": "data/normalized_infrastructure.geojson",
   "change_report_file": "diff_report.json",
-  "total_features": 415284,
+  "total_features": 415295,
   "missing_geometry_count": 340,
   "geometry_counts": {
-    "LineString": 394068,
+    "LineString": 394079,
     "MultiLineString": 145,
     "Point": 20731,
     "missing": 340
@@ -15,10 +15,10 @@
     "military_industrial": 6419,
     "other_infrastructure": 153,
     "power": 44729,
-    "transport": 349475
+    "transport": 349486
   },
   "source_counts": {
-    "geofabrik_osm_roads": 281907,
+    "geofabrik_osm_roads": 281918,
     "nightwatch_map": 5220,
     "osint_varta_archive": 6419,
     "russia_oil_power_map": 114189,
@@ -7573,12 +7573,12 @@
     "un_locode:UAZZO": 1
   },
   "confidence_counts": {
-    "A": 396096,
+    "A": 396107,
     "B": 18848,
     "C": 340
   },
   "coordinate_precision_counts": {
-    "centroid": 394213,
+    "centroid": 394224,
     "exact": 13182,
     "location_centroid": 7549,
     "missing": 340
@@ -7587,19 +7587,19 @@
     {
       "id": "Russia",
       "label": "Russia",
-      "count": 308464,
+      "count": 308470,
       "point_count": 11212
     },
     {
       "id": "Ukraine",
       "label": "Ukraine",
-      "count": 54528,
+      "count": 54532,
       "point_count": 428
     },
     {
       "id": "Belarus",
       "label": "Belarus",
-      "count": 39719,
+      "count": 39720,
       "point_count": 276
     },
     {
@@ -8427,188 +8427,188 @@
       "file_details": [
         {
           "file": "transport_roads_part001.geojson",
-          "size_bytes": 47996105,
+          "size_bytes": 47996108,
           "feature_count": 8836
         },
         {
           "file": "transport_roads_part002.geojson",
-          "size_bytes": 47996513,
+          "size_bytes": 47996394,
           "feature_count": 8978
         },
         {
           "file": "transport_roads_part003.geojson",
-          "size_bytes": 47996247,
+          "size_bytes": 47996080,
           "feature_count": 8987
         },
         {
           "file": "transport_roads_part004.geojson",
-          "size_bytes": 47999196,
+          "size_bytes": 47999218,
           "feature_count": 8961
         },
         {
           "file": "transport_roads_part005.geojson",
-          "size_bytes": 47999756,
+          "size_bytes": 47999690,
           "feature_count": 8938
         },
         {
           "file": "transport_roads_part006.geojson",
-          "size_bytes": 47997736,
+          "size_bytes": 47997722,
           "feature_count": 8944
         },
         {
           "file": "transport_roads_part007.geojson",
-          "size_bytes": 47997110,
+          "size_bytes": 47997390,
           "feature_count": 8919
         },
         {
           "file": "transport_roads_part008.geojson",
-          "size_bytes": 47999510,
+          "size_bytes": 47999116,
           "feature_count": 8957
         },
         {
           "file": "transport_roads_part009.geojson",
-          "size_bytes": 47999451,
+          "size_bytes": 47999479,
           "feature_count": 8913
         },
         {
           "file": "transport_roads_part010.geojson",
-          "size_bytes": 47995363,
+          "size_bytes": 47995494,
           "feature_count": 8981
         },
         {
           "file": "transport_roads_part011.geojson",
-          "size_bytes": 47999639,
+          "size_bytes": 47999822,
           "feature_count": 9014
         },
         {
           "file": "transport_roads_part012.geojson",
-          "size_bytes": 47997968,
+          "size_bytes": 47997785,
           "feature_count": 9013
         },
         {
           "file": "transport_roads_part013.geojson",
-          "size_bytes": 47998388,
+          "size_bytes": 47998481,
           "feature_count": 9047
         },
         {
           "file": "transport_roads_part014.geojson",
-          "size_bytes": 47996780,
+          "size_bytes": 47996771,
           "feature_count": 9027
         },
         {
           "file": "transport_roads_part015.geojson",
-          "size_bytes": 47999362,
-          "feature_count": 8999
+          "size_bytes": 47994130,
+          "feature_count": 8998
         },
         {
           "file": "transport_roads_part016.geojson",
-          "size_bytes": 47998061,
+          "size_bytes": 47998037,
           "feature_count": 9116
         },
         {
           "file": "transport_roads_part017.geojson",
-          "size_bytes": 47999574,
+          "size_bytes": 47999888,
           "feature_count": 9140
         },
         {
           "file": "transport_roads_part018.geojson",
-          "size_bytes": 47997852,
+          "size_bytes": 47997715,
           "feature_count": 9135
         },
         {
           "file": "transport_roads_part019.geojson",
-          "size_bytes": 47997433,
+          "size_bytes": 47997669,
           "feature_count": 9078
         },
         {
           "file": "transport_roads_part020.geojson",
-          "size_bytes": 47997889,
+          "size_bytes": 47997718,
           "feature_count": 9133
         },
         {
           "file": "transport_roads_part021.geojson",
-          "size_bytes": 47998760,
+          "size_bytes": 47998316,
           "feature_count": 9182
         },
         {
           "file": "transport_roads_part022.geojson",
-          "size_bytes": 47996744,
+          "size_bytes": 47997738,
           "feature_count": 8889
         },
         {
           "file": "transport_roads_part023.geojson",
-          "size_bytes": 47999829,
+          "size_bytes": 47999983,
           "feature_count": 8881
         },
         {
           "file": "transport_roads_part024.geojson",
-          "size_bytes": 47997412,
+          "size_bytes": 47998520,
           "feature_count": 8942
         },
         {
           "file": "transport_roads_part025.geojson",
-          "size_bytes": 47997133,
+          "size_bytes": 47997067,
           "feature_count": 9009
         },
         {
           "file": "transport_roads_part026.geojson",
-          "size_bytes": 47998911,
+          "size_bytes": 47999045,
           "feature_count": 9052
         },
         {
           "file": "transport_roads_part027.geojson",
-          "size_bytes": 47999082,
+          "size_bytes": 47996079,
           "feature_count": 9044
         },
         {
           "file": "transport_roads_part028.geojson",
-          "size_bytes": 47999497,
-          "feature_count": 8971
+          "size_bytes": 47999215,
+          "feature_count": 8972
         },
         {
           "file": "transport_roads_part029.geojson",
-          "size_bytes": 47996552,
-          "feature_count": 9008
+          "size_bytes": 47999232,
+          "feature_count": 9011
         },
         {
           "file": "transport_roads_part030.geojson",
-          "size_bytes": 47995874,
+          "size_bytes": 47998017,
           "feature_count": 9130
         },
         {
           "file": "transport_roads_part031.geojson",
-          "size_bytes": 47996084,
+          "size_bytes": 47996121,
           "feature_count": 9111
         },
         {
           "file": "transport_roads_part032.geojson",
-          "size_bytes": 13515016,
-          "feature_count": 2572
+          "size_bytes": 13555873,
+          "feature_count": 2580
         }
       ],
-      "count": 281907,
+      "count": 281918,
       "point_count": 0,
-      "line_count": 281907,
+      "line_count": 281918,
       "subcategories": [
         {
           "id": "primary",
           "label": "Primary road",
-          "count": 151676
+          "count": 151692
         },
         {
           "id": "trunk",
           "label": "Trunk road",
-          "count": 94640
+          "count": 94639
         },
         {
           "id": "trunk_link",
           "label": "Trunk road link",
-          "count": 14170
+          "count": 14171
         },
         {
           "id": "primary_link",
           "label": "Primary road link",
-          "count": 14116
+          "count": 14111
         },
         {
           "id": "motorway",
