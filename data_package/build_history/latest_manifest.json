@@ -1,7 +1,7 @@
 {
-  "build_id": "2026-12-13T20:00:25Z",
+  "build_id": "2026-12-17T11:10:21Z",
   "snapshot": "data_package/build_history/latest_change_baseline.geojson.gz",
   "snapshot_type": "compact_change_baseline",
-  "object_count": 415419,
-  "updated_at": "2026-12-13T21:12:37Z"
+  "object_count": 415554,
+  "updated_at": "2026-12-17T12:54:07Z"
 }
