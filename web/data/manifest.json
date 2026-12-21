@@ -1,10 +1,10 @@
 {
   "generated_from": "data/normalized_infrastructure.geojson",
   "change_report_file": "diff_report.json",
-  "total_features": 415622,
+  "total_features": 415652,
   "missing_geometry_count": 340,
   "geometry_counts": {
-    "LineString": 394406,
+    "LineString": 394436,
     "MultiLineString": 145,
     "Point": 20731,
     "missing": 340
@@ -15,10 +15,10 @@
     "military_industrial": 6419,
     "other_infrastructure": 153,
     "power": 44729,
-    "transport": 349813
+    "transport": 349843
   },
   "source_counts": {
-    "geofabrik_osm_roads": 282245,
+    "geofabrik_osm_roads": 282275,
     "nightwatch_map": 5220,
     "osint_varta_archive": 6419,
     "russia_oil_power_map": 114189,
@@ -7573,12 +7573,12 @@
     "un_locode:UAZZO": 1
   },
   "confidence_counts": {
-    "A": 396434,
+    "A": 396464,
     "B": 18848,
     "C": 340
   },
   "coordinate_precision_counts": {
-    "centroid": 394551,
+    "centroid": 394581,
     "exact": 13182,
     "location_centroid": 7549,
     "missing": 340
@@ -7587,19 +7587,19 @@
     {
       "id": "Russia",
       "label": "Russia",
-      "count": 308602,
+      "count": 308627,
       "point_count": 11212
     },
     {
       "id": "Ukraine",
       "label": "Ukraine",
-      "count": 54622,
+      "count": 54624,
       "point_count": 428
     },
     {
       "id": "Belarus",
       "label": "Belarus",
-      "count": 39818,
+      "count": 39819,
       "point_count": 276
     },
     {
@@ -7635,7 +7635,7 @@
     {
       "id": "Norway",
       "label": "Norway",
-      "count": 936,
+      "count": 938,
       "point_count": 900
     },
     {
@@ -8427,27 +8427,27 @@
       "file_details": [
         {
           "file": "transport_roads_part001.geojson",
-          "size_bytes": 47999664,
+          "size_bytes": 47999616,
           "feature_count": 8836
         },
         {
           "file": "transport_roads_part002.geojson",
-          "size_bytes": 47996859,
+          "size_bytes": 47996932,
           "feature_count": 8976
         },
         {
           "file": "transport_roads_part003.geojson",
-          "size_bytes": 47998363,
+          "size_bytes": 47998809,
           "feature_count": 8985
         },
         {
           "file": "transport_roads_part004.geojson",
-          "size_bytes": 47996329,
+          "size_bytes": 47996673,
           "feature_count": 8958
         },
         {
           "file": "transport_roads_part005.geojson",
-          "size_bytes": 47999922,
+          "size_bytes": 47999974,
           "feature_count": 8937
         },
         {
@@ -8457,153 +8457,153 @@
         },
         {
           "file": "transport_roads_part007.geojson",
-          "size_bytes": 47998856,
+          "size_bytes": 47998912,
           "feature_count": 8918
         },
         {
           "file": "transport_roads_part008.geojson",
-          "size_bytes": 47997995,
+          "size_bytes": 47996746,
           "feature_count": 8954
         },
         {
           "file": "transport_roads_part009.geojson",
-          "size_bytes": 47997955,
+          "size_bytes": 47998073,
           "feature_count": 8911
         },
         {
           "file": "transport_roads_part010.geojson",
-          "size_bytes": 47996017,
+          "size_bytes": 47996100,
           "feature_count": 8980
         },
         {
           "file": "transport_roads_part011.geojson",
-          "size_bytes": 47999897,
-          "feature_count": 9010
+          "size_bytes": 47995155,
+          "feature_count": 9009
         },
         {
           "file": "transport_roads_part012.geojson",
-          "size_bytes": 47995207,
+          "size_bytes": 47995780,
           "feature_count": 9011
         },
         {
           "file": "transport_roads_part013.geojson",
-          "size_bytes": 47994174,
+          "size_bytes": 47995235,
           "feature_count": 9044
         },
         {
           "file": "transport_roads_part014.geojson",
-          "size_bytes": 47998076,
+          "size_bytes": 47998143,
           "feature_count": 9026
         },
         {
           "file": "transport_roads_part015.geojson",
-          "size_bytes": 47996249,
+          "size_bytes": 47996258,
           "feature_count": 8996
         },
         {
           "file": "transport_roads_part016.geojson",
-          "size_bytes": 47995063,
+          "size_bytes": 47995135,
           "feature_count": 9111
         },
         {
           "file": "transport_roads_part017.geojson",
-          "size_bytes": 47996833,
+          "size_bytes": 47997643,
           "feature_count": 9138
         },
         {
           "file": "transport_roads_part018.geojson",
-          "size_bytes": 47996581,
-          "feature_count": 9134
+          "size_bytes": 47999363,
+          "feature_count": 9135
         },
         {
           "file": "transport_roads_part019.geojson",
-          "size_bytes": 47998753,
-          "feature_count": 9075
+          "size_bytes": 47995887,
+          "feature_count": 9074
         },
         {
           "file": "transport_roads_part020.geojson",
-          "size_bytes": 47998693,
+          "size_bytes": 47998191,
           "feature_count": 9130
         },
         {
           "file": "transport_roads_part021.geojson",
-          "size_bytes": 47998180,
+          "size_bytes": 47999644,
           "feature_count": 9180
         },
         {
           "file": "transport_roads_part022.geojson",
-          "size_bytes": 47998931,
-          "feature_count": 8893
+          "size_bytes": 47995632,
+          "feature_count": 8894
         },
         {
           "file": "transport_roads_part023.geojson",
-          "size_bytes": 47999114,
-          "feature_count": 8881
+          "size_bytes": 47998797,
+          "feature_count": 8882
         },
         {
           "file": "transport_roads_part024.geojson",
-          "size_bytes": 47997946,
-          "feature_count": 8943
+          "size_bytes": 47996050,
+          "feature_count": 8940
         },
         {
           "file": "transport_roads_part025.geojson",
-          "size_bytes": 47995126,
-          "feature_count": 9003
+          "size_bytes": 47997736,
+          "feature_count": 9004
         },
         {
           "file": "transport_roads_part026.geojson",
-          "size_bytes": 47999421,
-          "feature_count": 9060
+          "size_bytes": 47997765,
+          "feature_count": 9062
         },
         {
           "file": "transport_roads_part027.geojson",
-          "size_bytes": 47999313,
-          "feature_count": 9038
+          "size_bytes": 47997875,
+          "feature_count": 9036
         },
         {
           "file": "transport_roads_part028.geojson",
-          "size_bytes": 47998196,
+          "size_bytes": 47997610,
           "feature_count": 8969
         },
         {
           "file": "transport_roads_part029.geojson",
-          "size_bytes": 47997254,
+          "size_bytes": 47997574,
           "feature_count": 9004
         },
         {
           "file": "transport_roads_part030.geojson",
-          "size_bytes": 47999852,
-          "feature_count": 9124
+          "size_bytes": 47998349,
+          "feature_count": 9123
         },
         {
           "file": "transport_roads_part031.geojson",
-          "size_bytes": 47994876,
-          "feature_count": 9107
+          "size_bytes": 47995136,
+          "feature_count": 9108
         },
         {
           "file": "transport_roads_part032.geojson",
-          "size_bytes": 15622809,
-          "feature_count": 2972
+          "size_bytes": 15789336,
+          "feature_count": 3003
         }
       ],
-      "count": 282245,
+      "count": 282275,
       "point_count": 0,
-      "line_count": 282245,
+      "line_count": 282275,
       "subcategories": [
         {
           "id": "primary",
           "label": "Primary road",
-          "count": 151799
+          "count": 151808
         },
         {
           "id": "trunk",
           "label": "Trunk road",
-          "count": 94816
+          "count": 94821
         },
         {
           "id": "trunk_link",
           "label": "Trunk road link",
-          "count": 14204
+          "count": 14219
         },
         {
           "id": "primary_link",
@@ -8613,7 +8613,7 @@
         {
           "id": "motorway",
           "label": "Motorway",
-          "count": 6438
+          "count": 6439
         },
         {
           "id": "motorway_link",
